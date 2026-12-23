@@ -237,7 +237,7 @@ autonomous-ai-agents/
 
 ## Price and free trial
 
-Devoku plans start from USD 39 a month for one computer, or USD 29 a month when billed every 6 months. One computer runs many agents, so each agent you add lowers the cost per agent. Check the [pricing page](https://www.devoku.com/pricing/) for current sizes and terms.
+Devoku plans start from $39 a month for one computer, or $29 a month when billed every 6 months. One computer runs many agents, so each agent you add lowers the cost per agent. Check the [pricing page](https://www.devoku.com/pricing/) for current sizes and terms.
 
 [Start free trial](https://app.devoku.com/)
 
