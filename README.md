@@ -249,6 +249,7 @@ Devoku plans start from $39 a month for one computer, or $29 a month when billed
 - [what-are-ai-agents](https://github.com/devoku-ai/what-are-ai-agents): a four question test that sorts bots into chatbot, workflow or agent.
 - [custom-ai-agents](https://github.com/devoku-ai/custom-ai-agents): an 8 step setup guide and a script that turns a checklist into rules.
 - [ai-agent-communication](https://github.com/devoku-ai/ai-agent-communication): set up a writer and a checker agent, then check their message log.
+- [ai-agent-dashboard](https://github.com/devoku-ai/ai-agent-dashboard): see which agent failed, fix the run and chart recent runs.
 
 ## Contributing
 
