@@ -251,6 +251,7 @@ Devoku plans start from $39 a month for one computer, or $29 a month when billed
 - [ai-agent-communication](https://github.com/devoku-ai/ai-agent-communication): set up a writer and a checker agent, then check their message log.
 - [ai-agent-dashboard](https://github.com/devoku-ai/ai-agent-dashboard): see which agent failed, fix the run and chart recent runs.
 - [ai-desktop-agent](https://github.com/devoku-ai/ai-desktop-agent): decide which computer jobs need an agent, a script or a click recorder.
+- [ai-agent-hosting](https://github.com/devoku-ai/ai-agent-hosting): give an agent that works alone a place to run, with retries and backups.
 
 ## Contributing
 
